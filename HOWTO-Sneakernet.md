@@ -37,7 +37,8 @@ It works out of the box, which doubles as a docking-station.
 ![](http://stuff2233.club/~meshenger/sneaker-net/1.jpg)
 Our victim.
 
-
+![](http://stuff2233.club/~meshenger/sneaker-net/IMG_0104.jpg)
+Cut of the bottom sole.
 
 
 
