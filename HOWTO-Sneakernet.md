@@ -11,15 +11,17 @@ The sneakernet is
 
 
 ### Gathering materials
->shoes 
+-shoes 
 
->cheap USB lipo powerbank, 2500mAh, http://www.artimbilgisayar.com/index.php?route=product/product&product_id=245(charges and discharges at the same time)
+-cheap USB lipo powerbank, 2500mAh, http://www.artimbilgisayar.com/index.php?route=product/product&product_id=245(charges and discharges at the same time)
 
->2x micro usb b
+-2x micro usb b
 
->openwrt compatible router (TP-Link TL-WR703N, http://wiki.openwrt.org/toh/tp-link/tl-wr703n)
+-openwrt compatible router (TP-Link TL-WR703N, http://wiki.openwrt.org/toh/tp-link/tl-wr703n)
 
->optional: shake/jerk-off flashlight to charge the battery while walking/running
+-optional: shake/jerk-off flashlight to charge the battery while walking/running
+
+
 
 ### Step by step process
 
