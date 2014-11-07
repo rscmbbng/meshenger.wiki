@@ -10,8 +10,8 @@ List of materials:
 List of tools:
 * Soldering Iron
 
-Optional for finishing:
-* Sylicon and Maizena mix
+Optional:
+* A [Belcrete](https://github.com/rscmbbng/meshenger/wiki/HOWTO-Belcrete) finishing would greatly improve the safety of the device, and would also add a softening effect that makes it a great reading light as well.
 
 ///
 
