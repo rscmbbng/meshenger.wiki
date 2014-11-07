@@ -12,7 +12,11 @@
 
 ### Introduction
 
-The sneakernet is 
+The [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) implementation of Meshenger is a perfect demonstration of it's flexibility. It consists of a running shoe with built in battery and wireless router running Meshenger. It automatically syncs its content when encountering another Sneakernet node, allowing you to share a large amount files, theoretically all over the world.
+
+It works out of the box, which doubles as a docking-station.
+
+"Sneakernet, join the race"
 
 
 ### Gathering materials
