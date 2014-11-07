@@ -1,4 +1,5 @@
 **You might easily end up in a situation in which you don't have access to a wall plug to deploy your favorite mesh networking device..**
+
 _What can you do in that situation?_
 ### **A standard light bulb socket could be a viable alternative!**
 
