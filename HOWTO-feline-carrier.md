@@ -7,7 +7,7 @@ A pack animal is a working animal used by humans as means of transporting materi
 ## Gathering materials
 
 * a mounting harness easily found in pet shops
-* a BelCrete or similar reinforcing material to provide a suitable mounting platform
+* a [[BelCrete | HOWTO-Belcrete ]] or similar reinforcing material to provide a suitable mounting platform
 * battery mounts (2x 2AA holders)
 * a small OpenWRT-compatible router such as the WR-703N 
 ![](http://stuff2233.club/~meshenger/feline-carrier/IMG_1941_k.jpg)
