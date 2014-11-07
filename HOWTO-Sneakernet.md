@@ -34,6 +34,9 @@ It works out of the box, which doubles as a docking-station.
 
 ### Step by step process
 
+![ou](http://stuff2233.club/~meshenger/sneaker-net/IMG_1907_k.jpg)
+
+
 
 ### Software adjustments
 Meshenger codebase supports syncing of every kind of file. Only the web interface (webapp.html) needs to be modified to accommodate file listing.
