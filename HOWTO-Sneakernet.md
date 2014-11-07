@@ -5,4 +5,20 @@
     http://en.wikipedia.org/wiki/Warez
 
 
+### Introduction
+
 The sneakernet is 
+
+
+### Gathering materials
+>shoes 
+>cheap USB lipo powerbank, 2500mAh, http://www.artimbilgisayar.com/index.php?route=product/product&product_id=245(charges and discharges at the same time)
+>2x mini usb b
+>openwrt compatible router (TP-Link TL-WR703N, http://wiki.openwrt.org/toh/tp-link/tl-wr703n)
+>optional: shake/jerk-off flashlight to charge the battery while walking/running
+
+### Step by step process
+
+
+### Software adjustments
+Meshenger codebase supports syncing of every kind of file. Only the web interface (webapp.html) needs to be modified to accommodate file listing.
