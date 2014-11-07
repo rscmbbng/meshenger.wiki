@@ -34,7 +34,11 @@ It works out of the box, which doubles as a docking-station.
 
 ### Step by step process
 
-![ou](http://stuff2233.club/~meshenger/sneaker-net/IMG_1907_k.jpg)
+![](http://stuff2233.club/~meshenger/sneaker-net/1.JPG)
+Our victim.
+
+
+
 
 
 
