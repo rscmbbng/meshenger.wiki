@@ -1,9 +1,10 @@
 ![Feline carrier bringing node home](http://stuff2233.club/~meshenger/feline-carrier/IMG_1955_k.jpg)
-A small house cat bringing in data after a nocturnal roam
+
+a small house cat bringing in data after a nocturnal roam
 
 # Mount for feline carriers 
 
-A pack animal is a working animal used by humans as means of transporting materials or digital information by attaching them so their weight bears on the animal's back; the term may be applied to either an individual animal or a species so employed. While carrying loads is traditionally done by pack animals of the ungulate (hoofed animals) species or domesticated Equidae (horse family) smaller species such as the mustelidae (weasel family) or smaller members of the felidae (cat-like) species can be employed for carrying data broadcasters. 
+A pack animal is a working animal used by humans as means of transporting materials or digital information by attaching them so their weight bears on the animal's back; the term may be applied to either an individual animal or a species so employed. While carrying loads is traditionally done by pack animals of the ungulate (hoofed animals) species or domesticated Equidae (horse family), smaller species such as the Mustelidae (weasel family) or smaller members of the Felidae (cat-like) species can be employed for carrying data broadcasters. 
 
 ## Gathering materials
 
