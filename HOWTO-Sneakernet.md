@@ -13,7 +13,7 @@ The sneakernet is
 ### Gathering materials
 -shoes 
 
--cheap USB lipo powerbank, 2500mAh, http://www.artimbilgisayar.com/index.php?route=product/product&product_id=245(charges and discharges at the same time)
+-[cheap USB lipo powerbank 2500mAh](http://www.artimbilgisayar.com/index.php?route=product/product&product_id=245)(charges and discharges at the same time)
 
 -2x micro usb b
 
