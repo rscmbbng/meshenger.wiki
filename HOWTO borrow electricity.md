@@ -1,4 +1,6 @@
-To be able to install your device in places where a 220x wall plug is not available, an E27 light bulb socket could be a viable alternative.
+**You might easily end up in a situation in which you don't have access to a wall plug.**
+_How to deploy your meshenger node in that situation?_
+### **An E27 light bulb socket could be a viable alternative!**
 
 ![blurb](http://stuff2233.club/~meshenger/bulb/5.JPG)
 
