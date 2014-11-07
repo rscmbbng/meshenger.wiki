@@ -1,5 +1,5 @@
-**You might easily end up in a situation in which you don't have access to a wall plug.**
-_How to deploy your meshenger node in that situation?_
+**You might easily end up in a situation in which you don't have access to a wall plug to deploy your favorite mesh networking device.. **
+_What can you do in that situation?_
 ### **An E27 light bulb socket could be a viable alternative!**
 
 ![blurb](http://stuff2233.club/~meshenger/bulb/5.JPG)
