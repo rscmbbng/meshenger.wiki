@@ -13,8 +13,6 @@ List of tools:
 Optional:
 * A [Belcrete](https://github.com/rscmbbng/meshenger/wiki/HOWTO-Belcrete) finishing would greatly improve the safety of the device, and would also add a softening effect that makes it a great reading light.
 
-///
-
 ![blurb](http://stuff2233.club/~meshenger/bulb/1l.jpg)
 
 ![blurb](http://stuff2233.club/~meshenger/bulb/2v.jpg)
