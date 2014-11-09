@@ -5,7 +5,7 @@ Meshenger is designed to be used on both static and mobile nodes. Although every
 
 ### Hardware
 * Persistant cyclic nodes  
-* Parasitic nodes for light fixtures in urban spaces
+* [[Parasitic nodes for light fixtures in urban spaces | HOWTO-borrow-electricity]]
 * [[Mounts for feline carrier networks | HOWTO-feline-carrier]]
 * [[Sneakernet implementation | HOWTO-Sneakernet]] 
 * Bike-mounted nodes for commute networks
