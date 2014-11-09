@@ -6,4 +6,4 @@ The material properties of Belcrete make a cheap and ideal solution for waterpro
 
 ![](http://www.stuff2233.club/~meshenger/belcrete/IMG_1870_k.jpg)
 
-A typical BelCrete working setup showing most of the required ingredients.
+A typical BelCrete working setup showing most of the required ingredients. Silicon-kit, Maizena and pigment
