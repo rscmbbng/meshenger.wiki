@@ -10,7 +10,7 @@ A pack animal is a working animal used by humans as means of transporting materi
 
 * a mounting harness easily found in pet shops
 * a [[BelCrete | HOWTO-Belcrete ]] or similar reinforcing material to provide a suitable mounting platform
-* battery mounts (2x 2AA holders)
+* battery mounts (2x 2AA holders) [example1](https://www.conrad.nl/nl/batterijhouders-d-voor-2-penlites-l-x-b-x-h-58-x-32-x-145-mm-651043.html?sc.queryFromSuggest=true), [example2](http://nl.rs-online.com/web/p/battery-holders-mounts/6142368/)
 * a small OpenWRT-compatible router such as the WR-703N
 
 
