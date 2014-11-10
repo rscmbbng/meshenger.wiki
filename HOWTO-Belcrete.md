@@ -52,7 +52,7 @@ Casting silicone is a very nice method to make moulds out of anything but keep i
 * Cheapest silicone caulk (acetic acid type) 
 * Caulk gun
 * Knife
-* Pigment (acrylic paint, food coloring)
+* Pigment (acrylic paint, food colouring)
 * STRONG mixing containers
 * STRONG mixing sticks
 * Gloves
@@ -60,5 +60,8 @@ Casting silicone is a very nice method to make moulds out of anything but keep i
 * Advisable: gasmask, eye protection
 
 #### Steps
-* Mix Silicone with Naptha untill you have the consistency you want (1:5 in volume for castable silicone?)
-*
+* Mix Silicone with Naphtha until you have the consistency you want (1:5 in volume for castable silicone?)
+* Add some (just a bit) cornstarch to encourage the curing process (the more you add the more naptha you'll need to add...)
+* Add colouring, Cast it! (mind that naphtha dissolves certain materials, inks etc).
+* Leave it to cure for at least 8-12 hours!
+* Over the next few days the mould will start to shrink a bit, possibly rendering it useless, keep this in mind...
