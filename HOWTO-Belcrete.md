@@ -8,7 +8,7 @@ The material properties of Belcrete make a cheap and ideal solution for waterpro
 
 A typical BelCrete working setup showing most of the required ingredients. Silicon-kit, Cornstarch and pigment.
 
-Using Naphtha one can make a cast-able version of this silicone, the smell is even worse and be prepared for some shrinking of the mould  (and longer curing times, say 1 day at least).
+Using Petroleum Naphtha one can make a cast-able version of this silicone, the smell is even worse and be prepared for some shrinking of the mould  (and longer curing times, say 1 day at least).
 
 ### Basic version
 
@@ -43,3 +43,22 @@ Using Naphtha one can make a cast-able version of this silicone, the smell is ev
 
 
 ### Cast-able version
+
+Casting silicone is a very nice method to make moulds out of anything but keep in mind that this home brew recipe is no where nearly as practical is the real (expensive) deal (casting silicone). If you want to make a mould, I would 'stick' to making a simple press moulds using the recipe described above!
+
+
+* Petroleum naphtha
+* Cornstarch
+* Cheapest silicone caulk (acetic acid type) 
+* Caulk gun
+* Knife
+* Pigment (acrylic paint, food coloring)
+* STRONG mixing containers
+* STRONG mixing sticks
+* Gloves
+* Plexiglass working surface (you could also use plastic (garbage) bags, foils...etc)
+* Advisable: gasmask, eye protection
+
+#### Steps
+* Mix Silicone with Naptha untill you have the consistency you want (1:5 in volume for castable silicone?)
+*
