@@ -12,3 +12,10 @@ Meshenger is designed to be used on both static and mobile nodes. Although every
 
 ### Software
 * [[Configuring an Open-WRT compatible router to use with Meshenger | HOWTO-configure]]
+
+
+
+
+#### Made possible by
+
+Creative Industries Fund NL, Worm Rotterdam, and V2 Institute for Unstable Media.
