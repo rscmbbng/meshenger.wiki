@@ -34,7 +34,7 @@ Using Naphtha one can make a cast-able version of this silicone, the smell is ev
 * At a certain point it won't stick to your hands too badly which allows it to be moulded like playdough, try to see if you can roll a ball from it.
 * At this point you should work quite fast, since the theres a limited timeframe between mouldable and semi-cured (10mins).
 * Mould your piece the way you want, using water and your fingers, you can get a really smooth surface. 
-* Leave it to dry for at least 2 hours.
+* Leave it to dry for at least 2 hours*.
 * Silicone sticks to nothing but itself, allowing it to be easily 'de-moulded' from any surface. Be careful though, you can permanently deform your model went its not completely cured!
 * Silicone can be glued to itself, even when one part is already cured.
 
