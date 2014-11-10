@@ -45,6 +45,7 @@ Using Petroleum Naphtha one can make a cast-able version of this silicone, the s
 ### Cast-able version
 
 Casting silicone is a very nice method to make moulds out of anything but keep in mind that this home brew recipe is no where nearly as practical is the real (expensive) deal (casting silicone). If you want to make a mould, I would 'stick' to making a simple press moulds using the recipe described above!
+I experimented with every kind of solvent imaginable, and all gave mediocre results, like terrible shrinkage, not curing at all, dissolving moulds etc. Petroleum Naphtha was the best of the worst, but be prepared for some shrinkage (causing deformations over time) and longer curing times, oh yeah, and even worse odours.
 
 
 * Petroleum naphtha
