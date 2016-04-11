@@ -1,14 +1,13 @@
 ### Belcrete
 
-A term coined by Roel Roscam Abbing for the flexible, smelly substance that holds some of our example equipment together.
+A neologism based on the words "De Bel" and"concrete" for the flexible, smelly substance that holds some of our example equipment together.
 
-The material properties of Belcrete make a cheap and ideal solution for waterproofing and making custom containers. Additionally it can be used to add grip or protective surfaces to objects. By default BelCrete is milky white but with the addition of pigment it can take any color.
+The material properties of Belcrete make a cheap and ideal solution forwaterproofing and making custom containers. Additionally it can be used to add grip or protective surfaces to objects. By default, Belcrete is milky white but with the addition of pigment it can take any color.
+
+Using Petroleum Naphtha one can make a cast-able version of this silicone, the smell is even worse and be prepared for some shrinking of the mould (and longer curing times, say 1 day at least).
+
 
 ![](http://www.stuff2233.club/~meshenger/belcrete/IMG_1870_k.jpg)
-
-A typical BelCrete working setup showing most of the required ingredients. Silicon-kit, Cornstarch and pigment.
-
-Using Petroleum Naphtha one can make a cast-able version of this silicone, the smell is even worse and be prepared for some shrinking of the mould  (and longer curing times, say 1 day at least).
 
 ### Basic version
 
