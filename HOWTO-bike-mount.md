@@ -6,7 +6,7 @@
 2. lay down some padding
 ![lay down some padding](http://sn0wcrash.net/flz/mshngr/bike_meshenger5.jpg)
 
-3. insert your meshenger node
+3. insert your meshenger node here
 ![insert your meshenger node here](http://sn0wcrash.net/flz/mshngr/bike_meshenger4.jpg)
 
 4. wire it up, fire it up!
